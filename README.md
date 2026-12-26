@@ -2,6 +2,7 @@
 
 <p>
   <a href="https://github.com/ShenpingDD/dsh-wooden-fish/releases/latest"><img alt="release" src="https://img.shields.io/github/v/release/ShenpingDD/dsh-wooden-fish?label=release&color=8b5a2b"></a>
+  <a href="https://www.npmjs.com/package/@shenpingdd/dsh-wooden-fish"><img alt="npm" src="https://img.shields.io/npm/v/@shenpingdd/dsh-wooden-fish?color=8b5a2b"></a>
   <a href="LICENSE"><img alt="license" src="https://img.shields.io/github/license/ShenpingDD/dsh-wooden-fish?label=license&color=8b5a2b"></a>
   <a href="package.json"><img alt="DSH" src="https://img.shields.io/badge/DSH-0.2.2--rc.5-1f6feb"></a>
   <a href="https://awesome-dsh-plugin.com/p/ShenpingDD/dsh-wooden-fish/"><img alt="listed in awesome-dsh-plugin" src="https://img.shields.io/badge/awesome--dsh--plugin-listed-8b5a2b"></a>
@@ -35,6 +36,9 @@ Nothing else is touched: no new window, no separate server, no background daemon
 Listed in the [awesome-dsh-plugin](https://awesome-dsh-plugin.com/p/ShenpingDD/dsh-wooden-fish/) registry, so the plugin market inside DSH Desktop can install it directly. From a terminal:
 
 ```bash
+# from npm (recommended)
+dsh plugin --profile web add @shenpingdd/dsh-wooden-fish
+
 # prebuilt tarball — no build approval, no build step
 dsh plugin --profile web add https://github.com/ShenpingDD/dsh-wooden-fish/releases/latest/download/dsh-wooden-fish.tgz
 
@@ -44,7 +48,7 @@ dsh plugin --profile web add --config.minimumReleaseAge=0 -w github:ShenpingDD/d
 # then restart dsh — the fish shows up at the bottom-right
 ```
 
-Install into the profile you actually run (the Desktop app manages its own profile; `web` is the usual CLI one). To remove it again: `dsh plugin --profile web remove dsh-wooden-fish`.
+Install into the profile you actually run (the Desktop app manages its own profile; `web` is the usual CLI one). To remove it again: `dsh plugin --profile web remove @shenpingdd/dsh-wooden-fish`.
 
 Installing from a local checkout works the same way — pass the repo path instead of `github:…`.
 
@@ -114,6 +118,7 @@ Stored at `$DSH_HOME/wooden-fish-data.json` (default `~/.dsh`):
 | DSH | `>=0.2.2-rc.1 <0.3.0-0`; verified end-to-end on **0.2.2-rc.5** (host routes, bundled client, overlay + settings mounting, persistence) |
 | Node | `>=20` |
 | Profile | any DSH profile you run (a *web profile bundle*: install it into the profile that hosts your GUI) |
+| npm | `@shenpingdd/dsh-wooden-fish` — the unscoped `dsh-wooden-fish` name on npm belongs to an unrelated package |
 | Renamed | This plugin used to be published as `wooden-fish-dsh`. The data file and the `/muyu/*` routes are unchanged, so existing counts carry over — see [CHANGELOG](CHANGELOG.md) |
 
 ## 🛠 How it works

@@ -45,10 +45,11 @@ npm version <major|minor|patch> --no-git-tag-version
 # add a CHANGELOG entry, commit, then:
 git tag -a vX.Y.Z -m "vX.Y.Z"
 git push origin main --tags
-npm pack                      # -> dsh-wooden-fish-X.Y.Z.tgz
-cp dsh-wooden-fish-X.Y.Z.tgz dsh-wooden-fish.tgz
+npm publish                   # scoped name: @shenpingdd/dsh-wooden-fish
+npm pack                      # -> shenpingdd-dsh-wooden-fish-X.Y.Z.tgz
+cp shenpingdd-dsh-wooden-fish-X.Y.Z.tgz dsh-wooden-fish.tgz
 gh release create vX.Y.Z --notes-file <notes> \
-  dsh-wooden-fish-X.Y.Z.tgz dsh-wooden-fish.tgz
+  shenpingdd-dsh-wooden-fish-X.Y.Z.tgz dsh-wooden-fish.tgz
 ```
 
 Keep the **version-free** asset name `dsh-wooden-fish.tgz` in every release: the

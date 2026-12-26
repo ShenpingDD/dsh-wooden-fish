@@ -2,6 +2,15 @@
 
 All notable changes to this project are documented here.
 
+## [2.0.2] — 2026-12-26
+
+First npm release.
+
+### Changed
+
+- Published on npm as **`@shenpingdd/dsh-wooden-fish`** — the unscoped `dsh-wooden-fish` name on npm belongs to an unrelated package, so the npm package is scoped. Install with `dsh plugin --profile web add @shenpingdd/dsh-wooden-fish`.
+- The client module id, host plugin name and the `cordis.patch.yml` row's `name` follow the scoped package name (the entry `id` stays `dsh-wooden-fish`); README quick start now lists the npm install first.
+
 ## [2.0.1] — 2026-11-25
 
 Marketplace assets, plus a contrast fix the storefront screenshots surfaced.

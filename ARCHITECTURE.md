@@ -29,7 +29,7 @@ The package is a **bundle** in the web profile: `dsh.bundle.patch` points at
 ```yaml
 - insert:
     - id: dsh-wooden-fish
-      name: dsh-wooden-fish
+      name: '@shenpingdd/dsh-wooden-fish'
 ```
 
 into the loader entry tree. The loader resolves the **host** face through the

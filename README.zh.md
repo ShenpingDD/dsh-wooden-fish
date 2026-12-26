@@ -2,6 +2,7 @@
 
 <p>
   <a href="https://github.com/ShenpingDD/dsh-wooden-fish/releases/latest"><img alt="release" src="https://img.shields.io/github/v/release/ShenpingDD/dsh-wooden-fish?label=release&color=8b5a2b"></a>
+  <a href="https://www.npmjs.com/package/@shenpingdd/dsh-wooden-fish"><img alt="npm" src="https://img.shields.io/npm/v/@shenpingdd/dsh-wooden-fish?color=8b5a2b"></a>
   <a href="LICENSE"><img alt="license" src="https://img.shields.io/github/license/ShenpingDD/dsh-wooden-fish?label=license&color=8b5a2b"></a>
   <a href="package.json"><img alt="DSH" src="https://img.shields.io/badge/DSH-0.2.2--rc.5-1f6feb"></a>
   <a href="https://awesome-dsh-plugin.com/p/ShenpingDD/dsh-wooden-fish/"><img alt="已收录于 awesome-dsh-plugin" src="https://img.shields.io/badge/awesome--dsh--plugin-listed-8b5a2b"></a>
@@ -35,6 +36,9 @@ DSH 是 DeepSeek Harness 桌面端与其 Web 界面背后的宿主框架，界�
 本插件已收录于 [awesome-dsh-plugin](https://awesome-dsh-plugin.com/p/ShenpingDD/dsh-wooden-fish/) 注册表，DSH 桌面端内置的插件市场可以直接搜到并安装。命令行方式：
 
 ```bash
+# 从 npm 安装（推荐）
+dsh plugin --profile web add @shenpingdd/dsh-wooden-fish
+
 # 装预构建 tarball——无需构建授权、无构建步骤
 dsh plugin --profile web add https://github.com/ShenpingDD/dsh-wooden-fish/releases/latest/download/dsh-wooden-fish.tgz
 
@@ -44,7 +48,7 @@ dsh plugin --profile web add --config.minimumReleaseAge=0 -w github:ShenpingDD/d
 # 然后重启 dsh —— 木鱼出现在右下角
 ```
 
-请装进你实际在跑的那个 profile（桌面端由应用自己管理 profile，`web` 是命令行常用的那个）。卸载：`dsh plugin --profile web remove dsh-wooden-fish`。
+请装进你实际在跑的那个 profile（桌面端由应用自己管理 profile，`web` 是命令行常用的那个）。卸载：`dsh plugin --profile web remove @shenpingdd/dsh-wooden-fish`。
 
 从本地检出目录安装同理，把 `github:…` 换成仓库路径即可。
 
