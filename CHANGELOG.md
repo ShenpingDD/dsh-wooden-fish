@@ -2,6 +2,18 @@
 
 All notable changes to this project are documented here.
 
+## [2.1.0] — 2026-12-27
+
+DeepSeek Harness **0.4.0-rc.1** compatibility.
+
+### Changed
+
+- `engines.dsh` relaxed from `>=0.2.2-rc.1 <0.3.0-0` to `>=0.2.2-rc.1 <0.5.0-0`, so DSH 0.4.0-rc.1 accepts the plugin while 0.2.x stays supported.
+- Re-audited both halves against the 0.4.0-rc.1 sources shipped inside the desktop app's `app.asar`; no source changes were needed:
+  - **Host** (`lib/index.js`): `inject: ['webServer']`, the three `kind: 'exact'` routes (`/muyu/knock`, `/muyu/summary`, `/muyu/client-hello`) registered through `webServer.register` (still returns a disposer), and `ctx.effect(() => disposer)` keep the same contract. The routes omit `auth`, so they default to `required` as before; the same-origin browser client is admitted by DSH's connection authentication, like any `/api` fetch.
+  - **Client** (`lib/client.js`): `shell.overlay` and `settings.section` are still `kind: 'list', scope: 'root'`; `slots.register({ name, id, order, label })` still accepts a plain-string `label` (`SlotLabel = string | (() => string)`); `window.__ModuleLoader__.load({ id, factory })` and the `dsh.client.inject: ['@deepseek-ai/dsh-client-ui-renderer']` dependency are unchanged.
+- README / README.zh compatibility notes updated: DSH range is now `<0.5.0-0`, with 0.4.0-rc.1 checked against its shipped sources and 0.2.2-rc.5 remaining the end-to-end verified release.
+
 ## [2.0.2] — 2026-12-26
 
 First npm release.

@@ -4,7 +4,7 @@
   <a href="https://github.com/ShenpingDD/dsh-wooden-fish/releases/latest"><img alt="release" src="https://img.shields.io/github/v/release/ShenpingDD/dsh-wooden-fish?label=release&color=8b5a2b"></a>
   <a href="https://www.npmjs.com/package/@shenpingdd/dsh-wooden-fish"><img alt="npm" src="https://img.shields.io/npm/v/@shenpingdd/dsh-wooden-fish?color=8b5a2b"></a>
   <a href="LICENSE"><img alt="license" src="https://img.shields.io/github/license/ShenpingDD/dsh-wooden-fish?label=license&color=8b5a2b"></a>
-  <a href="package.json"><img alt="DSH" src="https://img.shields.io/badge/DSH-0.2.2--rc.5-1f6feb"></a>
+  <a href="package.json"><img alt="DSH" src="https://img.shields.io/badge/DSH-0.4.0--rc.1-1f6feb"></a>
   <a href="https://awesome-dsh-plugin.com/p/ShenpingDD/dsh-wooden-fish/"><img alt="listed in awesome-dsh-plugin" src="https://img.shields.io/badge/awesome--dsh--plugin-listed-8b5a2b"></a>
 </p>
 
@@ -29,7 +29,7 @@ DSH is the harness behind the DeepSeek Harness desktop app and its web GUI. Its 
 
 Nothing else is touched: no new window, no separate server, no background daemon. Uninstall the package and both halves disappear with it.
 
-> Needs a working DSH installation (0.2.2-rc.5 is what this release is verified on). If you do not run DSH yet, install that first — this package will not do anything on its own.
+> Needs a working DSH installation (compatible with 0.2.2-rc.1 through 0.4.0-rc.1; 0.4.0-rc.1 is source-audited, 0.2.2-rc.5 end-to-end verified). If you do not run DSH yet, install that first — this package will not do anything on its own.
 
 ## 🚀 Quick start
 
@@ -115,7 +115,7 @@ Stored at `$DSH_HOME/wooden-fish-data.json` (default `~/.dsh`):
 
 | | |
 |---|---|
-| DSH | `>=0.2.2-rc.1 <0.3.0-0`; verified end-to-end on **0.2.2-rc.5** (host routes, bundled client, overlay + settings mounting, persistence) |
+| DSH | `>=0.2.2-rc.1 <0.5.0-0`; compatible with **0.4.0-rc.1** — host/client APIs re-audited against the 0.4.0-rc.1 asar sources (`webServer.register` exact routes, `shell.overlay` + `settings.section` list slots, `ModuleLoader` bundle contract) and local smoke test passes; end-to-end verified on **0.2.2-rc.5** (host routes, bundled client, overlay + settings mounting, persistence) |
 | Node | `>=20` |
 | Profile | any DSH profile you run (a *web profile bundle*: install it into the profile that hosts your GUI) |
 | npm | `@shenpingdd/dsh-wooden-fish` — the unscoped `dsh-wooden-fish` name on npm belongs to an unrelated package |

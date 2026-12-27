@@ -4,7 +4,7 @@
   <a href="https://github.com/ShenpingDD/dsh-wooden-fish/releases/latest"><img alt="release" src="https://img.shields.io/github/v/release/ShenpingDD/dsh-wooden-fish?label=release&color=8b5a2b"></a>
   <a href="https://www.npmjs.com/package/@shenpingdd/dsh-wooden-fish"><img alt="npm" src="https://img.shields.io/npm/v/@shenpingdd/dsh-wooden-fish?color=8b5a2b"></a>
   <a href="LICENSE"><img alt="license" src="https://img.shields.io/github/license/ShenpingDD/dsh-wooden-fish?label=license&color=8b5a2b"></a>
-  <a href="package.json"><img alt="DSH" src="https://img.shields.io/badge/DSH-0.2.2--rc.5-1f6feb"></a>
+  <a href="package.json"><img alt="DSH" src="https://img.shields.io/badge/DSH-0.4.0--rc.1-1f6feb"></a>
   <a href="https://awesome-dsh-plugin.com/p/ShenpingDD/dsh-wooden-fish/"><img alt="已收录于 awesome-dsh-plugin" src="https://img.shields.io/badge/awesome--dsh--plugin-listed-8b5a2b"></a>
 </p>
 
@@ -29,7 +29,7 @@ DSH 是 DeepSeek Harness 桌面端与其 Web 界面背后的宿主框架，界�
 
 除此之外不碰任何东西：不开新窗口、不起独立服务、不驻留后台进程。卸载这个包，两半一起消失。
 
-> 前提是你已经有一个可用的 DSH 环境（本次发布验证在 0.2.2-rc.5）。还没装 DSH 的话请先装它——单独装这个包不会有任何效果。
+> 前提是你已经有一个可用的 DSH 环境（兼容 0.2.2-rc.1 至 0.4.0-rc.1；0.4.0-rc.1 已按其内置源码复核，0.2.2-rc.5 上做过端到端验证）。还没装 DSH 的话请先装它——单独装这个包不会有任何效果。
 
 ## 🚀 快速开始
 
@@ -115,7 +115,7 @@ dsh plugin --profile web add --config.minimumReleaseAge=0 -w github:ShenpingDD/d
 
 | | |
 |---|---|
-| DSH | `>=0.2.2-rc.1 <0.3.0-0`；已在 **0.2.2-rc.5** 上端到端实测（宿主路由、客户端 bundle、悬浮层与设置页挂载、持久化） |
+| DSH | `>=0.2.2-rc.1 <0.5.0-0`；兼容 **0.4.0-rc.1**——已按其 asar 内源码复核宿主/客户端 API（`webServer.register` exact 路由、`shell.overlay` + `settings.section` list 槽位、`ModuleLoader` bundle 契约）且本地 smoke 通过；已在 **0.2.2-rc.5** 上端到端实测（宿主路由、客户端 bundle、悬浮层与设置页挂载、持久化） |
 | Node | `>=20` |
 | Profile | 装进你实际运行的任意 DSH profile（它是 *web profile bundle*，要装在承载 GUI 的那个 profile 里） |
 | 改名 | 本插件曾用名 `wooden-fish-dsh`。数据文件与 `/muyu/*` 路由保持不变，原有计数直接沿用——见 [CHANGELOG](CHANGELOG.md) |
